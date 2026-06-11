@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - FinanceTracker</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 flex font-sans">
+
+    <aside class="w-64 bg-white h-screen shadow-md fixed p-6 flex flex-col justify-between">
+        <div>
+            <h2 class="text-2xl font-bold text-green-600 mb-8">💰 FinanceTracker</h2>
+            <nav class="space-y-4">
+                <a href="dashboard.html" class="block py-2 px-4 rounded bg-green-50 text-green-700 font-bold">📊 Dashboard</a>
+                <a href="expenses.html" class="block py-2 px-4 rounded text-gray-600 hover:bg-gray-50">💸 Expenses & Income</a>
+                <a href="goals.html" class="block py-2 px-4 rounded text-gray-600 hover:bg-gray-50">🎯 Budgets & Goals</a>
+                <a href="reports.html" class="block py-2 px-4 rounded text-gray-600 hover:bg-gray-50">📈 Reports</a>
+            </nav>
+        </div>
+<div class="pt-4 border-t border-slate-100 space-y-1">
+    <a href="profile.html" class="flex items-center space-x-3 py-2.5 px-4 rounded-xl text-slate-500 hover:bg-slate-50 hover:text-slate-800 font-semibold transition">
+        <span>👤</span> <span>User Profile</span>
+    </a>
+    
+    <a href="#" onclick="alert('Access Restricted: Admin Credentials Required.')" class="flex items-center space-x-3 py-2.5 px-4 rounded-xl text-slate-400 hover:bg-amber-50 hover:text-amber-700 text-xs font-bold tracking-wide transition">
+        <span>🛡️</span> <span>SYSTEM ADMIN</span>
+    </a>
+</div>
+    </aside>
+
+    <main class="ml-64 p-8 w-full">
+        <header class="flex justify-between items-center mb-8">
+            <h1 class="text-3xl font-bold text-gray-800">Welcome Back, Alex!</h1>
+            <span class="text-sm bg-gray-200 px-3 py-1 rounded-full text-gray-700">June 2026</span>
+        </header>
+
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <p class="text-sm text-gray-500 uppercase font-bold">Total Income</p>
+                <p class="text-3xl font-bold text-green-600">$4,500.00</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <p class="text-sm text-gray-500 uppercase font-bold">Total Expenses</p>
+                <p class="text-3xl font-bold text-red-500">$1,850.20</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <p class="text-sm text-gray-500 uppercase font-bold">Net Savings</p>
+                <p class="text-3xl font-bold text-blue-600">$2,649.80</p>
+            </div>
+        </section>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            <div class="bg-white p-6 rounded-xl shadow-sm lg:col-span-2">
+                <h3 class="text-xl font-bold mb-4 text-gray-800">Recent Transactions</h3>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr class="border-b text-gray-400 text-sm">
+                                <th class="pb-2">Description</th>
+                                <th class="pb-2">Category</th>
+                                <th class="pb-2">Date</th>
+                                <th class="pb-2 text-right">Amount</th>
+                            </tr>
+                        </thead>
+                        <tbody class="text-gray-600 divide-y">
+                            <tr>
+                                <td class="py-3 font-medium text-gray-900">Freelance Web Design</td>
+                                <td class="py-3"><span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded">Income</span></td>
+                                <td class="py-3 text-sm">June 10</td>
+                                <td class="py-3 text-right text-green-600 font-bold">+$1,200.00</td>
+                            </tr>
+                            <tr>
+                                <td class="py-3 font-medium text-gray-900">Grocery Store</td>
+                                <td class="py-3"><span class="bg-red-100 text-red-800 text-xs px-2 py-1 rounded">Groceries</span></td>
+                                <td class="py-3 text-sm">June 08</td>
+                                <td class="py-3 text-right text-red-500 font-bold">-$142.50</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="bg-white p-6 rounded-xl shadow-sm">
+                <h3 class="text-xl font-bold mb-4 text-gray-800">Quick Add</h3>
+                <form class="space-y-4">
+                    <div>
+                        <label class="block text-xs font-bold text-gray-500 uppercase mb-1">Type</label>
+                        <select class="w-full border rounded-lg p-2 bg-gray-50"><option>Expense</option><option>Income</option></select>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-gray-500 uppercase mb-1">Amount ($)</label>
+                        <input type="number" placeholder="0.00" class="w-full border rounded-lg p-2 bg-gray-50">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-gray-500 uppercase mb-1">Description</label>
+                        <input type="text" placeholder="e.g., Gas, Coffee" class="w-full border rounded-lg p-2 bg-gray-50">
+                    </div>
+                    <button type="button" class="w-full bg-green-600 hover:bg-green-700 text-white font-bold py-2 rounded-lg transition">Add Transaction</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>
